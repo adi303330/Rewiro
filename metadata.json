@@ -1,0 +1,6 @@
+{
+  "name": "REWIRO Legal Documents",
+  "description": "Legal documents portal for REWIRO (Privacy Policy and Terms & Conditions).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
